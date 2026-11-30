@@ -35,6 +35,7 @@
 ### En curso — Constructor de planes del gimnasio (pedido por Nando el 4-nov-2026, por pasos; cada paso se ve en localhost antes de subir)
 > Terminó el plan de 4 semanas y el gimnasio le dio otro de 8. Idea: **Nuevo plan → semanas → cada semana con sus días (puede tener 5 o menos, para recuperar una sesión perdida) → ejercicios elegidos de una lista con «+» → dentro de cada ejercicio una tabla por serie: Repite, Peso (kg) y Pausa** (como la app del gimnasio). Sin fotos: descripción y búsqueda/URL de vídeo.
 - ✅ **Paso 1:** `data/plan.json` (8 semanas, la 1 con sus 4 días) y `gym.js` enseña la semana en curso (`diasDelPlan`). Subido y desplegado el 4-nov-2026.
+- ✅ **30-nov-2026:** la semana 2 copiada en las semanas 3 a 8 de `data/plan.json` (Nando cree que el gimnasio le puso el mismo plan las 8 semanas).
 - ✅ **Paso 2 (subido y desplegado el 4-nov-2026):** `constructor-plan.js` — «Editar plan» en Entreno, plan nuevo, días y ejercicios con select y «+», guardado en `gymPlan` e Importar/Exportar, todas las filas con desplegable. Pendiente: «+ Semana» / «Quitar última semana» para cambiar las semanas de un plan ya creado (8 → 4 o 5).
 - (original) pantalla «Nuevo plan» (nombre, semanas, días) y elegir ejercicios con «+» (lista o escribir uno nuevo); «+ Añadir día»/«Quitar día» por semana (hasta 7: subir el tope de `copia.js`); guardar el plan propio en el almacén y en Exportar/Importar.
 - ✅ **Semanas anteriores por año → mes** y **«Quitar» sesión** (doble toque; pedido el 4-nov-2026 porque una sesión apuntada sin querer no se podía borrar).

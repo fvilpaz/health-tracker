@@ -71,11 +71,203 @@
         { "id": "s2d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
       ] }
     ] },
-    { "days": [] },
-    { "days": [] },
-    { "days": [] },
-    { "days": [] },
-    { "days": [] },
-    { "days": [] }
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s3d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s3d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s3d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s3d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s3d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s3d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s3d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s3d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s3d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s3d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s3d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s3d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s3d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s3d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s3d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s3d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s3d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s3d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s3d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s3d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s3d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s3d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s3d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] },
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s4d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s4d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s4d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s4d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s4d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s4d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s4d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s4d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s4d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s4d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s4d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s4d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s4d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s4d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s4d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s4d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s4d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s4d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s4d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s4d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s4d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s4d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s4d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] },
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s5d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s5d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s5d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s5d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s5d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s5d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s5d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s5d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s5d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s5d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s5d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s5d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s5d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s5d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s5d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s5d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s5d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s5d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s5d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s5d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s5d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s5d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s5d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] },
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s6d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s6d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s6d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s6d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s6d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s6d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s6d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s6d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s6d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s6d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s6d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s6d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s6d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s6d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s6d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s6d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s6d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s6d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s6d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s6d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s6d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s6d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s6d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] },
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s7d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s7d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s7d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s7d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s7d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s7d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s7d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s7d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s7d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s7d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s7d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s7d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s7d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s7d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s7d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s7d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s7d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s7d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s7d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s7d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s7d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s7d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s7d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] },
+    { "days": [
+      { "id": "1", "exercises": [
+        { "id": "s8d1e1", "ref": "d1e1", "name": "Press de banca placas" },
+        { "id": "s8d1e2", "ref": "n1", "name": "Press de banca inclinada con mancuernas" },
+        { "id": "s8d1e3", "ref": "d1e2", "name": "Aperturas inclinadas con mancuernas" },
+        { "id": "s8d1e4", "ref": "n2", "name": "Bíceps máquina banco Scott" },
+        { "id": "s8d1e5", "ref": "d3e4", "name": "Bíceps máquina de pie barra Z" },
+        { "id": "s8d1e6", "ref": "n3", "name": "Abdominales (encogimiento de abdominales en banco)" }
+      ] },
+      { "id": "2", "exercises": [
+        { "id": "s8d4e1", "ref": "d1e5", "name": "Extensión de piernas máquina" },
+        { "id": "s8d4e2", "ref": "d1e6", "name": "Prensa inclinada máquina discos" },
+        { "id": "s8d4e3", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s8d4e4", "ref": "d2e5", "name": "Hack de piernas" },
+        { "id": "s8d4e5", "ref": "d2e7", "name": "Gemelos de pie" }
+      ] },
+      { "id": "3", "exercises": [
+        { "id": "s8d3e1", "ref": "d2e2", "name": "Remo sentado en máquina de placas" },
+        { "id": "s8d3e2", "ref": "d2e1", "name": "Jalón al pecho en polea" },
+        { "id": "s8d3e3", "ref": "n5", "name": "Remo en punta con soporte barra" },
+        { "id": "s8d3e4", "ref": "d4e5", "name": "Fondos de tríceps (máquina placa)" },
+        { "id": "s8d3e5", "ref": "n6", "name": "Tríceps con polea alta tras nuca (cuerda)" },
+        { "id": "s8d3e6", "ref": "n7", "name": "Press de hombros en máquina discos" },
+        { "id": "s8d3e7", "ref": "n8", "name": "Elevación lateral de hombros (máquina discos)", "sets": 4 }
+      ] },
+      { "id": "4", "exercises": [
+        { "id": "s8d2e1", "ref": "n9", "name": "Aductor (cerrando)" },
+        { "id": "s8d2e2", "ref": "n4", "name": "Sentadilla en multipower" },
+        { "id": "s8d2e3", "ref": "n10", "name": "Zancadas en multipower" },
+        { "id": "s8d2e4", "ref": "d2e6", "name": "Femoral tumbado" },
+        { "id": "s8d2e5", "ref": "n11", "name": "Peso muerto (máquina guiada discos)" }
+      ] }
+    ] }
   ]
 }

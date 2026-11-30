@@ -14,12 +14,13 @@ const planViejo = leer('gym.json');
 const fichas = leer('ejercicios-gym.json').ejercicios;
 const todos = plan.weeks.flatMap(s => s.days.flatMap(d => d.exercises));
 
-test('plan.json: 8 semanas empezando en lunes; las 2 primeras con sus 4 días y el resto, huecos vacíos para rellenar', () => {
+test('plan.json: 8 semanas empezando en lunes; todas con sus 4 días y los mismos ejercicios', () => {
   assert.equal(plan.weeks.length, 8);
   assert.equal(new Date(plan.inicio + 'T00:00:00').getDay(), 1, 'el plan empieza en lunes');
   assert.deepEqual(plan.weeks[0].days.map(d => d.id), ['1', '2', '3', '4']);
   assert.deepEqual(plan.weeks[1].days.map(d => d.id), ['1', '2', '3', '4']);
-  assert.ok(plan.weeks.slice(2).every(s => Array.isArray(s.days) && s.days.length === 0));
+  const sinIds = s => s.days.map(d => [d.id, d.exercises.map(({ id, ...resto }) => resto)]);
+  for (const s of plan.weeks.slice(2)) assert.deepEqual(sinIds(s), sinIds(plan.weeks[1]));   // 30-nov-2026: mismo plan las 8 semanas
   assert.ok(Number.isInteger(plan.sets) && Number.isInteger(plan.reps) && Number.isInteger(plan.rest));
 });
 
@@ -45,13 +46,15 @@ test('plan.json: ejercicios con id único, sin repetir dentro del día, y los qu
 
 test('semana en curso: por fecha; una semana aún vacía enseña la última rellena; nunca se sale del plan', () => {
   const app = crearApp(), dias = (p, f) => plano(app.get('diasDelPlan')(p, new Date(f + 'T12:00:00')));
-  const con2 = plano(plan); con2.weeks[1].days = [{ id: '1', exercises: [{ id: 'x', name: 'X' }] }];
-  assert.equal(dias(plan, '2026-11-04').semana, 1);
-  assert.equal(dias(plan, '2026-11-04').days.length, 4);
-  assert.equal(dias(plan, '2026-11-10').semana, 2, 'la semana 2 ya está rellena (7-nov-2026)');
-  assert.equal(dias(plan, '2026-11-17').semana, 2, 'la semana 3 está vacía: se sigue viendo la 2');
-  assert.equal(dias(plan, '2026-10-20').semana, 1, 'antes del inicio');
-  assert.equal(dias(plan, '2027-03-01').semana, 2, 'pasadas las 8 semanas: la última rellena');
+  const huecos = plano(plan); huecos.weeks.slice(2).forEach(s => { s.days = []; });   // semanas sin rellenar (pasa con «Editar plan»)
+  const con2 = plano(huecos); con2.weeks[1].days = [{ id: '1', exercises: [{ id: 'x', name: 'X' }] }];
+  assert.equal(dias(huecos, '2026-11-04').semana, 1);
+  assert.equal(dias(huecos, '2026-11-04').days.length, 4);
+  assert.equal(dias(huecos, '2026-11-10').semana, 2, 'la semana 2 ya está rellena (7-nov-2026)');
+  assert.equal(dias(huecos, '2026-11-17').semana, 2, 'la semana 3 está vacía: se sigue viendo la 2');
+  assert.equal(dias(huecos, '2026-10-20').semana, 1, 'antes del inicio');
+  assert.equal(dias(huecos, '2027-03-01').semana, 2, 'pasadas las 8 semanas: la última rellena');
+  assert.equal(dias(plan, '2026-11-30').semana, 5, 'el plan completo enseña su propia semana');
   assert.equal(dias(con2, '2026-11-10').semana, 2);
   assert.equal(dias(con2, '2026-11-10').days[0].exercises[0].name, 'X');
   assert.equal(dias(con2, '2026-11-04').semana, 1);
